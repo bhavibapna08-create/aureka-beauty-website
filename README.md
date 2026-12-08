@@ -72,4 +72,4 @@ A static, responsive, and accessible five-page website built for **Aureka Beauty
 1. Push the website files (`index.html`, `products.html`, `about.html`, `reviews.html`, `contact.html`, `README.md`, `.nojekyll`, `css/`, `js/`, and `assets/`) to a public GitHub repository.
 2. Open **Settings → Pages** in the repository.
 3. Under **Build and deployment → Source**, choose **Deploy from a branch**, select **`main`** and **`/ (root)`**, and click **Save**.
-4. Your site will go live at `https://<your-username>.github.io/<repository-name>/`.
+4. Your site will go live at `https://bhavibapna08-create.github.io/aureka-beauty-website/`.
