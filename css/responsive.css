@@ -1,0 +1,138 @@
+/* ==========================================================================
+   Aureka Beauty — Responsive Breakpoints (Tablet & Mobile)
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .pillars-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .primary-nav {
+    position: fixed;
+    top: calc(var(--header-height) + 32px);
+    left: 1rem;
+    right: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+    padding: 1.4rem;
+    border-radius: var(--radius-lg);
+    background-color: var(--color-ivory-pure);
+    border: 1px solid var(--color-border-gold);
+    box-shadow: var(--shadow-lg);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-10px);
+    transition: opacity var(--transition-fast), transform var(--transition-fast), visibility var(--transition-fast);
+    z-index: 1100;
+  }
+
+  .primary-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .primary-nav__list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.45rem;
+  }
+
+  .primary-nav__link {
+    display: block;
+    padding: 0.65rem 0.5rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .primary-nav__link::after {
+    display: none;
+  }
+
+  .header-actions .btn--header-wa {
+    display: none;
+  }
+
+  .hero-grid,
+  .split-feature,
+  .contact-grid,
+  .modal-product-grid,
+  .categories-grid,
+  .steps-grid,
+  .reviews-grid,
+  .videos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__meta {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 1.5rem, var(--container-max));
+  }
+
+  .hero__meta {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .hero-showcase {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-showcase__side {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pillars-grid,
+  .products-grid,
+  .footer-grid,
+  .story-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card__actions {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-tools {
+    flex-direction: row;
+    align-items: center;
+    gap: 0.6rem;
+    right: 1rem;
+    bottom: 1rem;
+  }
+
+  .floating-wa span {
+    display: none;
+  }
+
+  .floating-wa {
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 50%;
+  }
+
+  .site-footer {
+    padding-bottom: 5.75rem;
+  }
+}

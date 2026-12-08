@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | Aureka Beauty — 12 Herbal Hair, Skin &amp; Body Formulations</title>
+  <meta name="description" content="Explore all 12 small-batch herbal products by Aureka Beauty including Jata Manjul Tailam, Rogahara Tailam, Rosemary Oil, Amla & Neem Oil, Bhringraj & Hibiscus Oil, Shiro Shuddhi, Sharvanga, Mridukesha, and more.">
+  <meta name="theme-color" content="#193829">
+  <link rel="icon" type="image/jpeg" href="assets/logo/aureka-beauty-logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-announcement">
+    Handcrafted in small batches in <span>Udaipur, Rajasthan</span> &bull; Delivery across India &bull; Order directly on WhatsApp
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-mark" href="index.html" aria-label="Aureka Beauty Home">
+        <img class="brand-mark__img" src="assets/logo/aureka-beauty-logo.jpeg" alt="Aureka Beauty official botanical logo" width="48" height="48">
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">Aureka Beauty</span>
+          <span class="brand-mark__tag">Est. 24 May 2021 &bull; Udaipur</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <ul class="primary-nav__list">
+          <li><a class="primary-nav__link" href="index.html">Home</a></li>
+          <li><a class="primary-nav__link" href="products.html" aria-current="page">Products</a></li>
+          <li><a class="primary-nav__link" href="about.html">About Us</a></li>
+          <li><a class="primary-nav__link" href="reviews.html">Customer Reviews</a></li>
+          <li><a class="primary-nav__link" href="contact.html">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn--primary btn--sm btn--header-wa"
+          href="https://wa.me/917850019737?text=Hello%20Aureka%20Beauty%2C%20I%20would%20like%20to%20enquire%20about%20your%20herbal%20products."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+          </svg>
+          WhatsApp
+        </a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open navigation menu"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero--botanical page-hero--products">
+      <div class="container page-hero__inner">
+        <span class="eyebrow">Small-Batch Botanical Collection</span>
+        <h1>All 12 Aureka Beauty Formulations</h1>
+        <p>
+          Prepared at home in Udaipur without machinery. Filter by care category below, open any product for full ingredients and usage guidance, or tap WhatsApp to order directly.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-tabs" role="group" aria-label="Filter products by category">
+            <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Products (12)</button>
+            <button type="button" class="filter-btn" data-filter="hair" aria-pressed="false">Hair Care (7)</button>
+            <button type="button" class="filter-btn" data-filter="skin" aria-pressed="false">Skin Care (2)</button>
+            <button type="button" class="filter-btn" data-filter="body" aria-pressed="false">Body &amp; Daily Care (3)</button>
+          </div>
+          <p class="results-count" id="results-count" aria-live="polite">Showing 12 of 12 products</p>
+        </div>
+
+        <div class="products-grid" id="catalog-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section--beige">
+      <div class="container">
+        <div class="section-header section-header--center" data-reveal>
+          <span class="eyebrow">Ordering &amp; Shipping Note</span>
+          <h2>Personal Assistance on Every Order</h2>
+          <p>
+            Aureka Beauty delivers across India (shipping charges ₹100–₹300 depending on region). We accept all standard payment methods arranged directly with Taruna Kachhara on WhatsApp or Instagram. Retail orders only; bulk orders are not undertaken.
+          </p>
+          <div style="margin-top: 1.5rem;">
+            <a
+              class="btn btn--primary"
+              href="https://wa.me/917850019737?text=Hello%20Aureka%20Beauty%2C%20I%20would%20like%20help%20choosing%20products%20from%20your%20catalog."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Chat on WhatsApp for Guidance
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-backdrop" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-title" aria-hidden="true">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="product-modal-close" aria-label="Close product details">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="product-modal-body"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-brand__head">
+            <img src="assets/logo/aureka-beauty-logo.jpeg" alt="Aureka Beauty logo" width="48" height="48">
+            <strong>Aureka Beauty</strong>
+          </div>
+          <p>
+            Small-batch herbal hair, skin, and body care crafted at home without machinery by Taruna Kachhara in Udaipur, Rajasthan since 24 May 2021.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">All 12 Products</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="reviews.html">Customer Reviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Connect</h3>
+          <ul class="footer-links">
+            <li>
+              <a
+                href="https://wa.me/917850019737?text=Hello%20Aureka%20Beauty%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: +91 78500 19737
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/aureka.herbals?cnvx=dWduNWJzNWFzaHVy"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Instagram: @aureka.herbals
+              </a>
+            </li>
+            <li>
+              <a href="mailto:aurekaherbals@gmail.com">aurekaherbals@gmail.com</a>
+            </li>
+            <li>
+              <a
+                href="https://maps.app.goo.gl/UBvFtdsRLZWzWCeT9?g_st=ac"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                View Location on Google Maps
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Location &amp; Delivery</h3>
+          <p style="font-size: 0.9rem; color: rgba(250, 247, 240, 0.78); margin-bottom: 0.65rem;">
+            Based in Udaipur, Rajasthan, India. Delivery available across India (₹100–₹300 depending on region).
+          </p>
+          <p style="font-size: 0.82rem; color: rgba(250, 247, 240, 0.65);">
+            Traditional herbal formulations for personal care; individual experiences may vary.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2021&ndash;2026 Aureka Beauty. All rights reserved.</span>
+        <span>Founded by Taruna Kachhara &bull; Udaipur, Rajasthan</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-tools">
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+        <polyline points="18 15 12 9 6 15"></polyline>
+      </svg>
+    </button>
+    <a
+      class="floating-wa"
+      href="https://wa.me/917850019737?text=Hello%20Aureka%20Beauty%2C%20I%20would%20like%20to%20enquire%20about%20your%20products."
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Chat with Aureka Beauty on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span>WhatsApp Us</span>
+    </a>
+  </div>
+
+  <script src="js/products.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
